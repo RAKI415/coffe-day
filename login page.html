@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coffee Day Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3e5ab; /* coffee cream background */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .login-box {
+      background: #4b2e2e; /* dark coffee brown */
+      color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      width: 300px;
+      text-align: center;
+    }
+    .login-box h2 {
+      margin-bottom: 20px;
+    }
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+      background: #fff;
+      color: #000;
+    }
+    .login-box input[type="submit"] {
+      background: #d4a373; /* latte color */
+      color: #fff;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .login-box input[type="submit"]:hover {
+      background: #b5835a;
+    }
+    .coffee-icon {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <div class="coffee-icon">☕</div>
+    <h2>Coffee Day Login</h2>
+    <form action="dashboard.html" method="post">
+      <input type="text" name="username" placeholder="Enter Username" required>
+      <input type="password" name="password" placeholder="Enter Passwd" required>
+      <input type="submit" value="Login">
+    </form>
+  </div>
+</body>
+</html>
